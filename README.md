@@ -5,8 +5,8 @@
 ![Java](https://img.shields.io/badge/Java-17-orange?logo=openjdk&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-3.9-C71A36?logo=apachemaven&logoColor=white)
 ![Selenium](https://img.shields.io/badge/Selenium-4.41-43B02A?logo=selenium&logoColor=white)
-![TestNG](https://img.shields.io/badge/TestNG-7.12-red)
-![Allure](https://img.shields.io/badge/Allure-2.34-brightgreen)
+![TestNG](https://img.shields.io/badge/TestNG-7.12-DC143C?logo=testng&logoColor=white)
+![Allure Report](https://img.shields.io/badge/Allure%20Report-2.34-brightgreen?logo=statuspage&logoColor=white)
 ![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
 A production-grade **Selenium WebDriver** test automation framework built in **Java**, following the **Page Object Model** pattern. Designed for scalability, parallel execution, and rich Allure reporting.
